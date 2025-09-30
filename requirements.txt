@@ -1,0 +1,8 @@
+langchain
+langchain_community
+langchain-groq
+groq
+python-dotenv
+langchain-google-firestore
+firebase-admin
+streamlit
